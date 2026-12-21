@@ -1,0 +1,35 @@
+# Pescheria L'Ancora · website
+
+One-page website for Pescheria L'Ancora, Via Marina 50, Fossacesia (CH). Fresh fish counter and takeaway kitchen, open since 2007.
+
+Plain static HTML: no build step, no framework.
+
+```
+index.html        the whole site (styles inline, small script at the bottom for the mobile menu, menu tabs and reviews)
+img/              logo, footer logo, wave pattern, fritto misto photo
+design/tokens.json  colours, type and spacing from the L'Ancora design system
+```
+
+## Preview locally
+
+Open `index.html` in a browser, or run `python3 -m http.server` in this folder and visit http://localhost:8000.
+
+## Publish with GitHub Pages
+
+1. Repository **Settings → Pages**.
+2. Source: **Deploy from a branch**, branch `main`, folder `/ (root)`.
+3. The site goes live at `https://<user>.github.io/<repo>/` within a minute or two.
+
+## Custom domain (e.g. pescherialancora.it)
+
+1. In **Settings → Pages → Custom domain**, enter the domain. GitHub adds a `CNAME` file.
+2. At the registrar, point DNS to GitHub Pages:
+   - apex `@`: A records `185.199.108.153`, `185.199.109.153`, `185.199.110.153`, `185.199.111.153`
+   - `www`: CNAME to `<user>.github.io`
+3. Tick **Enforce HTTPS** once the certificate is issued.
+
+## Before going live
+
+- Confirm opening hours, phone number and menu with the shop.
+- Fonts load from Google Fonts. Under GDPR, self-hosting them is the safer option for an EU site.
+- Add P.IVA and a privacy note in the footer if the accountant confirms they are required.
