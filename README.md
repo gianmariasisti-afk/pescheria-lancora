@@ -6,11 +6,17 @@ Plain static HTML: no build step, no framework.
 
 ```
 index.html        the whole site (styles inline, small script at the bottom for the mobile menu, menu tabs and reviews)
+en/index.html     English version, generated: do not edit by hand
+tools/crea_inglese.py  translations, and the script that writes en/index.html
 favicon.ico, site.webmanifest, img/icona*   browser tab and home screen icons
 img/anteprima-social.jpg   link preview for Facebook and WhatsApp (1200x630)
 img/              logo, footer logo, wave pattern, fritto misto photo
 design/tokens.json  colours, type and spacing from the L'Ancora design system
 ```
+
+## English version
+
+Edit `index.html` only, then run `python3 tools/crea_inglese.py` and commit both pages. The script stops and lists any Italian text that has no translation yet. Dish names stay in Italian with an English explanation underneath.
 
 ## Seasonal: New Year's Eve menu
 
