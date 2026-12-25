@@ -7,6 +7,7 @@ Plain static HTML: no build step, no framework.
 ```
 index.html        the whole site (styles inline, small script at the bottom for the mobile menu, menu tabs and reviews)
 favicon.ico, site.webmanifest, img/icona*   browser tab and home screen icons
+img/anteprima-social.jpg   link preview for Facebook and WhatsApp (1200x630)
 img/              logo, footer logo, wave pattern, fritto misto photo
 design/tokens.json  colours, type and spacing from the L'Ancora design system
 ```
