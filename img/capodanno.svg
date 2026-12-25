@@ -1,0 +1,62 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="-305 -305 610 610" width="610" height="610"><defs>
+<filter id="lino" x="-3%" y="-3%" width="106%" height="106%">
+<feTurbulence type="fractalNoise" baseFrequency="0.09" numOctaves="2" seed="7" result="n"></feTurbulence>
+<feDisplacementMap in="SourceGraphic" in2="n" scale="4" xChannelSelector="R" yChannelSelector="G"></feDisplacementMap>
+</filter>
+<g id="spigola">
+<path d="M120 16 L138 0 L152 9 L168 -2 L182 8 L198 0 L210 11 L226 5 L238 22 Z M170 84 L186 102 L206 86 Z M262 80 L278 97 L296 74 Z" fill="#efe6d2"></path>
+<path d="M0 54 C36 20 110 8 190 10 C262 12 316 34 350 43 L400 8 C388 34 388 64 400 92 L350 57 C312 70 258 90 184 90 C108 91 40 80 0 54 Z" fill="#efe6d2"></path>
+<g fill="none" stroke="#14324a" stroke-width="2.6" stroke-linecap="round">
+<path d="M82 24 C98 42 98 64 82 82"></path>
+<path d="M4 56 C16 58 26 58 34 55"></path>
+<path d="M106 42 C180 34 270 42 344 50"></path>
+<path d="M112 26 L132 30 M142 21 L166 25 M178 19 L204 24 M216 21 L240 27 M252 27 L274 33 M286 35 L304 40"></path>
+<path d="M122 56 q8 6 0 13 M144 55 q8 7 0 15 M166 55 q8 7 0 16 M188 55 q8 7 0 16 M210 55 q8 7 0 16 M232 56 q8 6 0 14 M254 57 q7 5 0 11 M276 57 q6 4 0 9"></path>
+<path d="M362 42 L390 24 M364 50 L386 50 M362 58 L390 78"></path>
+</g>
+<circle cx="48" cy="44" r="8" fill="#14324a"></circle><circle cx="46" cy="42" r="2.6" fill="#efe6d2"></circle>
+</g>
+<g id="triglia">
+<path d="M112 18 L132 -2 L170 6 L200 14 Z M222 18 L246 4 L264 26 Z M150 82 L170 101 L190 84 Z" fill="#e8826a"></path>
+<path d="M4 62 C16 26 90 8 180 12 C260 16 316 36 350 44 L400 10 C386 36 386 62 400 90 L350 56 C310 70 250 88 176 88 C100 90 34 84 4 62 Z" fill="#e8826a"></path>
+<g fill="none" stroke="#14324a" stroke-width="2.6" stroke-linecap="round">
+<path d="M88 22 C104 42 104 64 88 84"></path>
+<path d="M8 64 C20 66 28 66 36 62"></path>
+<path d="M120 28 q10 8 0 17 M120 52 q10 8 0 17 M142 40 q10 8 0 17 M142 63 q10 7 0 15 M142 20 q10 7 0 14 M164 28 q10 8 0 17 M164 52 q10 8 0 17 M186 40 q10 8 0 17 M186 63 q10 7 0 14 M186 20 q10 7 0 14 M208 30 q10 8 0 16 M208 53 q10 8 0 16 M230 42 q9 7 0 15 M230 64 q8 6 0 11 M252 34 q8 7 0 14 M252 55 q8 6 0 13 M274 44 q7 6 0 12 M296 40 q6 5 0 10 M296 55 q6 4 0 8 M318 46 q5 4 0 8"></path>
+<path d="M364 42 L388 26 M366 50 L382 50 M364 58 L388 74"></path>
+</g>
+<circle cx="50" cy="42" r="8.5" fill="#14324a"></circle><circle cx="48" cy="40" r="2.8" fill="#e8826a"></circle>
+</g>
+<g id="sgombro">
+<path d="M130 20 L148 4 L176 16 Z M236 24 L250 10 L268 30 Z M236 78 L250 94 L268 70 Z M286 34 l7 -9 l7 12 Z M286 66 l7 9 l7 -12 Z M310 39 l6 -8 l6 11 Z M310 61 l6 8 l6 -11 Z" fill="#d7e2e0"></path>
+<path d="M0 52 C44 22 120 14 190 16 C262 18 316 40 352 47 L400 6 C382 36 382 62 400 94 L352 54 C314 64 258 84 184 84 C112 85 42 76 0 52 Z" fill="#d7e2e0"></path>
+<g fill="none" stroke="#14324a" stroke-width="3.4" stroke-linecap="round">
+<path d="M112 22 q10 9 2 22 M132 20 q10 10 2 25 M152 19 q10 10 2 27 M172 19 q10 10 2 27 M192 19 q10 10 2 27 M212 21 q9 9 2 25 M232 24 q9 9 2 22 M252 28 q8 8 2 19 M272 33 q7 6 2 14 M292 38 q5 5 1 10"></path>
+</g>
+<g fill="none" stroke="#14324a" stroke-width="2.4" stroke-linecap="round">
+<path d="M84 26 C98 42 98 60 84 76"></path>
+<path d="M4 53 C18 56 28 56 36 53"></path>
+<path d="M108 58 L330 51 M116 68 L260 63"></path>
+<path d="M366 42 L388 22 M366 58 L388 78"></path>
+</g>
+<circle cx="50" cy="44" r="8" fill="#14324a"></circle><circle cx="48" cy="42" r="2.6" fill="#d7e2e0"></circle>
+</g>
+<g id="stella"><path d="M0 -48 C6 -48 10 -26 16 -21 C23 -17 44 -23 46 -17 C48 -11 28 -2 25 5 C23 12 35 29 30 33 C25 36 9 21 0 21 C-9 21 -25 36 -30 33 C-35 29 -23 12 -25 5 C-28 -2 -48 -11 -46 -17 C-44 -23 -23 -17 -16 -21 C-10 -26 -6 -48 0 -48 Z" fill="#e8826a"></path><g fill="#14324a"><circle cx="0" cy="-5" r="3.4"></circle><circle cx="0" cy="-20" r="2.4"></circle><circle cx="0" cy="-32" r="1.8"></circle><circle cx="14" cy="-9" r="2.4"></circle><circle cx="27" cy="-13" r="1.8"></circle><circle cx="9" cy="8" r="2.4"></circle><circle cx="17" cy="19" r="1.8"></circle><circle cx="-9" cy="8" r="2.4"></circle><circle cx="-17" cy="19" r="1.8"></circle><circle cx="-14" cy="-9" r="2.4"></circle><circle cx="-27" cy="-13" r="1.8"></circle></g></g>
+<g id="scia"><path d="M150 0 L236 0" stroke="#efe6d2" stroke-width="4" stroke-linecap="round" stroke-dasharray="16 13" fill="none"></path><circle cx="258" cy="0" r="6" fill="#e8826a"></circle><circle cx="286" cy="0" r="4" fill="#efe6d2"></circle></g>
+<g id="fuoco">
+<use href="#spigola" transform="rotate(0) translate(290 0) scale(-0.47 0.47) translate(0 -50)"></use>
+<use href="#triglia" transform="rotate(30) translate(290 0) scale(-0.47 0.47) translate(0 -50)"></use>
+<use href="#sgombro" transform="rotate(60) translate(290 0) scale(-0.47 0.47) translate(0 -50)"></use>
+<use href="#spigola" transform="rotate(90) translate(290 0) scale(-0.47 0.47) translate(0 -50)"></use>
+<use href="#triglia" transform="rotate(120) translate(290 0) scale(-0.47 0.47) translate(0 -50)"></use>
+<use href="#sgombro" transform="rotate(150) translate(290 0) scale(-0.47 0.47) translate(0 -50)"></use>
+<use href="#spigola" transform="rotate(180) translate(290 0) scale(-0.47 0.47) translate(0 -50)"></use>
+<use href="#triglia" transform="rotate(210) translate(290 0) scale(-0.47 0.47) translate(0 -50)"></use>
+<use href="#sgombro" transform="rotate(240) translate(290 0) scale(-0.47 0.47) translate(0 -50)"></use>
+<use href="#spigola" transform="rotate(270) translate(290 0) scale(-0.47 0.47) translate(0 -50)"></use>
+<use href="#triglia" transform="rotate(300) translate(290 0) scale(-0.47 0.47) translate(0 -50)"></use>
+<use href="#sgombro" transform="rotate(330) translate(290 0) scale(-0.47 0.47) translate(0 -50)"></use>
+<use href="#scia" transform="rotate(15)"></use><use href="#scia" transform="rotate(45)"></use><use href="#scia" transform="rotate(75)"></use><use href="#scia" transform="rotate(105)"></use><use href="#scia" transform="rotate(135)"></use><use href="#scia" transform="rotate(165)"></use><use href="#scia" transform="rotate(195)"></use><use href="#scia" transform="rotate(225)"></use><use href="#scia" transform="rotate(255)"></use><use href="#scia" transform="rotate(285)"></use><use href="#scia" transform="rotate(315)"></use><use href="#scia" transform="rotate(345)"></use>
+<use href="#stella" transform="scale(1.45)"></use>
+</g>
+</defs><g filter="url(#lino)"><use href="#fuoco"/></g></svg>

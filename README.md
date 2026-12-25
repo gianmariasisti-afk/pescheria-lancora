@@ -10,6 +10,10 @@ img/              logo, footer logo, wave pattern, fritto misto photo
 design/tokens.json  colours, type and spacing from the L'Ancora design system
 ```
 
+## Seasonal: New Year's Eve menu
+
+The 31 December menu (`#capodanno`) and its banner hide themselves at midnight on 1 January 2027 (Rome time). To delete them, remove every block between `CAPODANNO` comments in `index.html` and `img/capodanno.svg`.
+
 ## Preview locally
 
 Open `index.html` in a browser, or run `python3 -m http.server` in this folder and visit http://localhost:8000.
