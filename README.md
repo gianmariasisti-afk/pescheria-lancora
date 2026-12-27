@@ -22,6 +22,10 @@ Edit `index.html` only, then run `python3 tools/crea_inglese.py` and commit both
 
 The 31 December menu (`#capodanno`) and its banner hide themselves at midnight on 1 January 2027 (Rome time). To delete them, remove every block between `CAPODANNO` comments in `index.html` and `img/capodanno.svg`.
 
+## Seasonal: January 2027 break
+
+Closed 1 to 11 January 2027, reopening Tuesday 12 January. The blue banner and the holiday hours box hide themselves on 13 January 2027 (Rome time). To delete them, remove every block between `FESTIVITÀ` comments and the dated entries in the structured data, then regenerate the English page.
+
 ## Preview locally
 
 Open `index.html` in a browser, or run `python3 -m http.server` in this folder and visit http://localhost:8000.

@@ -23,7 +23,7 @@
 <meta property="og:image:height" content="630">
 <meta property="og:image:alt" content="Pescheria L’Ancora, Fossacesia: fresh fish at the counter, seafood dishes to take away">
 <meta name="twitter:card" content="summary_large_image">
-<!-- Dati strutturati: orari e contatti devono restare uguali a quelli della pagina. Le voci con validFrom sono le festività 2026-27, da togliere dopo il 6 gennaio 2027 -->
+<!-- Dati strutturati: orari e contatti devono restare uguali a quelli della pagina. Le voci con validFrom sono le festività 2026-27 e la pausa di gennaio, da togliere dopo il 12 gennaio 2027 -->
 <script type="application/ld+json">
 {
  "@context": "https://schema.org",
@@ -77,13 +77,6 @@
   },
   {
    "@type": "OpeningHoursSpecification",
-   "validFrom": "2026-12-24",
-   "validThrough": "2026-12-24",
-   "opens": "08:00",
-   "closes": "19:00"
-  },
-  {
-   "@type": "OpeningHoursSpecification",
    "validFrom": "2026-12-25",
    "validThrough": "2026-12-28",
    "opens": "00:00",
@@ -99,14 +92,7 @@
   {
    "@type": "OpeningHoursSpecification",
    "validFrom": "2027-01-01",
-   "validThrough": "2027-01-01",
-   "opens": "00:00",
-   "closes": "00:00"
-  },
-  {
-   "@type": "OpeningHoursSpecification",
-   "validFrom": "2027-01-06",
-   "validThrough": "2027-01-06",
+   "validThrough": "2027-01-11",
    "opens": "00:00",
    "closes": "00:00"
   }
@@ -125,6 +111,11 @@
 <script>if (Date.now() >= Date.parse('2027-01-01T00:00:00+01:00')) document.documentElement.classList.add('capodanno-finito');</script>
 <style>.capodanno-finito .capodanno{display:none !important}</style>
 <!-- /CAPODANNO (scadenza) -->
+<!-- FESTIVITÀ 2026-27 (scadenza): il testo sul 28 dicembre sparisce il 29, avviso e riquadro della pausa spariscono il 13 gennaio 2027. Da togliere insieme ai blocchi FESTIVITÀ -->
+<script>if (Date.now() >= Date.parse('2026-12-29T00:00:00+01:00')) document.documentElement.classList.add('natale-finito');
+if (Date.now() >= Date.parse('2027-01-13T00:00:00+01:00')) document.documentElement.classList.add('pausa-finita');</script>
+<style>.natale-finito .natale,.pausa-finita .pausa{display:none !important}</style>
+<!-- /FESTIVITÀ (scadenza) -->
 <style>
 body{margin:0;background:#faf6ec}
 [hidden]{display:none !important}
@@ -458,8 +449,8 @@ a:focus-visible,button:focus-visible{outline:2px solid #2f6680;outline-offset:2p
   <a href="#capodanno" class="capodanno" style="display: block; background: #ad3e27; color: #faf6ec; font-size: 15px; line-height: 22px; text-align: center; text-decoration: none; padding: 11px 24px;"><strong style="font-weight: 600;">New Year’s Eve menu.</strong> Order by phone. <span style="text-decoration: underline; white-space: nowrap;">See the dishes</span></a>
   <!-- /CAPODANNO (avviso) -->
 
-  <!-- FESTIVITÀ 2026-27 (avviso): da togliere dopo il 6 gennaio 2027 -->
-  <a href="#orari-festivi" style="display: block; background: #14324a; color: #faf6ec; font-size: 15px; line-height: 22px; text-align: center; text-decoration: none; padding: 11px 24px;"><strong style="font-weight: 600;">Open 8:00 – 19:00 on 24 and 31 December.</strong> Closed 25 to 28 December, 1 and 6 January. <span style="text-decoration: underline; white-space: nowrap;">Holiday hours</span></a>
+  <!-- FESTIVITÀ 2026-27 (avviso): da togliere dopo il 12 gennaio 2027 -->
+  <a href="#orari-festivi" class="pausa" style="display: block; background: #14324a; color: #faf6ec; font-size: 15px; line-height: 22px; text-align: center; text-decoration: none; padding: 11px 24px;"><span class="natale">Closed until 28 December. </span><span class="capodanno">Open 8:00 – 19:00 on 31 December. </span><strong style="font-weight: 600;">Closed 1 to 11 January, reopening Tuesday 12.</strong> <span style="text-decoration: underline; white-space: nowrap;">Holiday and January hours</span></a>
   <!-- /FESTIVITÀ (avviso) -->
 
   <!-- NAV -->
@@ -888,15 +879,14 @@ a:focus-visible,button:focus-visible{outline:2px solid #2f6680;outline-offset:2p
           <dt style="font-weight: 500;">Saturday</dt><dd style="margin: 0;">8:00 – 13:00 · 16:30 – 20:00</dd>
           <dt style="font-weight: 500;">Sunday</dt><dd style="margin: 0; color: #4e5d68;">Closed</dd>
         </dl>
-        <!-- FESTIVITÀ 2026-27 (orari): da togliere dopo il 6 gennaio 2027 -->
-        <div id="orari-festivi" style="scroll-margin-top: 24px; background: #faf6ec; border-radius: 12px; padding: 20px; display: flex; flex-direction: column; gap: 14px;">
-          <h4 style="margin: 0; font-size: 18px; line-height: 24px; font-weight: 500; color: #ad3e27;">Holiday hours</h4>
+        <!-- FESTIVITÀ 2026-27 (orari): da togliere dopo il 12 gennaio 2027 -->
+        <div id="orari-festivi" class="pausa" style="scroll-margin-top: 24px; background: #faf6ec; border-radius: 12px; padding: 20px; display: flex; flex-direction: column; gap: 14px;">
+          <h4 style="margin: 0; font-size: 18px; line-height: 24px; font-weight: 500; color: #ad3e27;">Holiday and January hours</h4>
           <dl style="margin: 0; display: grid; grid-template-columns: auto 1fr; gap: 10px 20px; font-size: 16px; line-height: 24px;">
-            <dt style="font-weight: 500;">Thu 24 December</dt><dd style="margin: 0;"><span style="white-space: nowrap;">8:00 – 19:00</span><br><span style="font-size: 14px; line-height: 20px; color: #4e5d68;">open all day</span></dd>
             <dt style="font-weight: 500;">25 – 28 December</dt><dd style="margin: 0; color: #4e5d68;">Closed</dd>
             <dt style="font-weight: 500;">Thu 31 December</dt><dd style="margin: 0;"><span style="white-space: nowrap;">8:00 – 19:00</span><br><span style="font-size: 14px; line-height: 20px; color: #4e5d68;">open all day</span></dd>
-            <dt style="font-weight: 500;">Fri 1 January</dt><dd style="margin: 0; color: #4e5d68;">Closed</dd>
-            <dt style="font-weight: 500;">Wed 6 January</dt><dd style="margin: 0; color: #4e5d68;">Closed</dd>
+            <dt style="font-weight: 500;">1 – 11 January</dt><dd style="margin: 0; color: #4e5d68;">Closed</dd>
+            <dt style="font-weight: 500;">Tue 12 January</dt><dd style="margin: 0;"><span style="white-space: nowrap;">8:00 – 13:00</span><br><span style="font-size: 14px; line-height: 20px; color: #4e5d68;">reopening</span></dd>
           </dl>
           <p style="margin: 0; font-size: 14px; line-height: 20px; color: #4e5d68;">Usual hours on all other days.</p>
         </div>
